@@ -1,5 +1,3 @@
-# COS 0.1
-
 ## New Features
 
 - Boots without grub
