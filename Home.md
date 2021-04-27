@@ -1,6 +1,6 @@
-# COS Wiki
+# Welcome to the COS Wiki
 
-Version 0.3.1
+Current Version: 0.3.1
 
 ## Big Features
 
