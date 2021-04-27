@@ -6,3 +6,9 @@ Current Version: 0.3.1
 
 - Keyboard support
 - Print buffering
+
+## All Versions
+
+- [0.3](): Added keyboard support
+- [0.2](): Full VGA color
+- [0.1](): Print text
